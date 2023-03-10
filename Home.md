@@ -10,7 +10,7 @@ React 프로젝트의 진행 과정을 기록으로 남기는 공간입니다.
 
 |[김강철(cf9874)](https://github.com/cf9874)|[황혜인(hwanghaein)](https://github.com/hwanghaein)|[오소민(somin00)](https://github.com/somin00)|[전원근(supermantoman)](https://github.com/supermantoman)|[이현석(BrightSton)](https://github.com/BrightSton)| [박유림(yurimpark)](https://github.com/yurimpark)|
 |----|---|---|---|---|---|
-|<img src="https://user-images.githubusercontent.com/74148687/216492381-1fd2c1f6-7002-40fd-97d1-20b66cdeca2a.png" width="140" />|<img src ="https://user-images.githubusercontent.com/69625013/216495706-56f3dd47-a15c-4895-b346-19dbc9e29246.jpg" width="140">|<img src="" width="140">|<img src="" width="140">|<img src ="https://avatars.githubusercontent.com/u/116064230?v=4" width="140">|
+|<img src="https://user-images.githubusercontent.com/74148687/216492381-1fd2c1f6-7002-40fd-97d1-20b66cdeca2a.png" width="140" />|<img src ="https://user-images.githubusercontent.com/69625013/216495706-56f3dd47-a15c-4895-b346-19dbc9e29246.jpg" width="140">|<img src="" width="140">|<img src="https://avatars.githubusercontent.com/u/116064230?v=4" width="140">|<img src ="" width="140">|
 
 
 
