@@ -1,6 +1,6 @@
 <h1><a href="https://github.com/likelion-js-project4/tving/wiki">Home</a></h1>
 <h1>
-  <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+  <a href="https://github.com/react-karly/react-karly-project/wiki">
     Product Backlog
   </a>
 </h1>
