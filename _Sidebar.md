@@ -119,14 +119,43 @@
 
 <h1>📚Ground Rule</h1>
 <ul>
+
   <li>
     <a href="">
-      git commit 컨벤션
+      커밋 컨벤션
     </a>
   </li>
+
+  <li>
+    <a href="">
+      브랜치 컨벤션
+    </a>
+  </li>
+
+  <li>
+    <a href="">
+      마크업 컨벤션
+    </a>
+  </li>
+
+  <li>
+    <a href="">
+      CSS 컨벤션
+    </a>
+  </li> 
+
+  <li>
+    <a href="">
+      폴더 구성 컨벤션
+    </a>
+  </li> 
+
   <li>
     <a href="https://github.com/react-karly/react-karly-project/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">
       코딩 컨벤션
     </a>
   </li>
+
+
+
 </ul>
