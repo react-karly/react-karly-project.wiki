@@ -125,7 +125,7 @@
     </a>
   </li>
   <li>
-    <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+    <a href="">
       코딩 컨벤션
     </a>
   </li>
