@@ -1,5 +1,5 @@
 <img src=https://blog.kakaocdn.net/dn/c5yaqz/btqXXVBqHvp/SEBAeKYrkouV6xZGcWDa9k/img.webp width="150" />
-<img sec=https://i0.wp.com/news.kurly.com/wp-content/uploads/2022/03/indentity-1.png?fit=410%2C410&ssl=1 width="150" />
+<img src=https://i0.wp.com/news.kurly.com/wp-content/uploads/2022/03/indentity-1.png?fit=410%2C410&ssl=1 width="150" />
 
 Market Karly 프로젝트에 오신 것을 환영합니다 🤗
 
