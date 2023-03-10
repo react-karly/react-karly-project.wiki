@@ -1,1 +1,132 @@
-rrr
+<h1><a href="https://github.com/likelion-js-project4/tving/wiki">Home</a></h1>
+<h1>
+  <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+    Product Backlog
+  </a>
+</h1>
+
+<h1>Progress</h1>
+<details>
+  <summary>😀데일리 스크럼</summary>
+  <ul>
+    <li>
+      <a href="">
+        3월 10일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 13일
+      </a>
+    </li>
+        <li>
+      <a href="">
+        3월 14일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 15일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 16일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 17일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 20일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 21일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 22일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 23일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 24일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 27일
+      </a>
+    </li>
+    <li>
+      <a href="">
+        3월 28일
+      </a>
+    </li>
+  </ul>
+</details>
+<details>
+  <summary>✍주간 스프린트 회의</summary>
+  <ul>
+    <li>
+      <a href="">
+        Week1
+      </a>
+    </li>
+    <li>
+      <a href="">
+        Week2
+      </a>
+    </li>
+    <li>
+      <a href="">
+        Week3
+      </a>
+    </li>
+  </ul>
+</details>
+<details>
+  <summary>🤦‍♂️주간 스프린트 회고</summary>
+  <ul>
+    <li>
+      <a href="">
+        Week1
+      </a>
+    </li>
+    <li>
+      <a href="">
+        Week2
+      </a>
+    </li>
+ <li>
+      <a href="">
+        Week3
+      </a>
+    </li>
+  </ul>
+</details>
+
+<h1>📚Ground Rule</h1>
+<ul>
+  <li>
+    <a href="">
+      git commit 컨벤션
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      코딩 컨벤션
+    </a>
+  </li>
+</ul>
