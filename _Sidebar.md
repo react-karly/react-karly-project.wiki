@@ -117,7 +117,7 @@
   </ul>
 </details>
 
-<h1>📚Ground Rule</h1>
+<h1>Ground Rule</h1>
 <ul>
 
   <li>
