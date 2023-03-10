@@ -65,7 +65,7 @@
       </a>
     </li>
     <li>
-      <a href="">
+      <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-27%EC%9D%BC">
         3월 27일
       </a>
     </li>
