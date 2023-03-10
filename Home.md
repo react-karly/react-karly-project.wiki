@@ -12,7 +12,7 @@
 <br>
 <br>
 
-## 👪 Market Karly 프로젝트의 구성원
+# 👪 Market Karly 프로젝트의 구성원
 
 |[김강철(cf9874)](https://github.com/cf9874)|[황혜인(hwanghaein)](https://github.com/hwanghaein)|[오소민(somin00)](https://github.com/somin00)|[전원근(supermantoman)](https://github.com/supermantoman)|[이현석(BrightSton)](https://github.com/BrightSton)| [박유림(yurimpark)](https://github.com/yurimpark)|
 |----|---|---|---|---|---|
@@ -20,7 +20,7 @@
 
 <br>
 
-## 👊 프로젝트 목표
+# 👊 프로젝트 목표
 
 > ❗ 팀목표: 리액트 역량을 강화시키고, 협업 능력을 키우기
 
@@ -39,7 +39,7 @@
 
 <br>
 
-## 💬 컨벤션
+# 💬 컨벤션
 
 ### 📌 커밋 컨벤션
 <ol>
@@ -65,7 +65,7 @@
 
 <br>
 
-## 📆 데일리 스크럼
+# 📆 데일리 스크럼
 Market Karly React 프로젝트는 2023년 3월 9일 ~ 2023년 3월 29일까지의 기간 동안 진행되었습니다.
 
 
@@ -97,13 +97,13 @@ Market Karly React 프로젝트는 2023년 3월 9일 ~ 2023년 3월 29일까지�
 |[26]()|[27]()|[28]()|[29]()|30|31|
 
 
-## 💡 주간 스프린트 회의
+# 💡 주간 스프린트 회의
 |week1|week2|week3|
 |---|---|---|
 |[3월 9일 - 3월 15일](https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 16일 - 3월 22일](https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98)|[3월 23일 - 3월 29일](https://github.com/react-karly/react-karly-project/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98)
 
 
-## 💭 주간 스프린트 회고
+# 💭 주간 스프린트 회고
 |week1|week2|week3|
 |---|---|---|
 |[3월 9일 - 3월 15일]()|[3월 16일 - 3월 22일]()|[3월 23일 - 3월 29일]()
