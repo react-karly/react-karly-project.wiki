@@ -10,7 +10,7 @@
   <summary>😀데일리 스크럼</summary>
   <ul>
     <li>
-      <a href="">
+      <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-10%EC%9D%BC">
         3월 10일
       </a>
     </li>
