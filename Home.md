@@ -1,4 +1,4 @@
-<img src=https://blog.kakaocdn.net/dn/c5yaqz/btqXXVBqHvp/SEBAeKYrkouV6xZGcWDa9k/img.webp width="200px" />
+<img src=https://blog.kakaocdn.net/dn/c5yaqz/btqXXVBqHvp/SEBAeKYrkouV6xZGcWDa9k/img.webp width="150" />
 
 Market Karly 프로젝트에 오신 것을 환영합니다 🤗
 
