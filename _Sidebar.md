@@ -145,7 +145,7 @@
   </li> 
 
   <li>
-    <a href="">
+    <a href="https://github.com/react-karly/react-karly-project/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%84%B1-%EC%BB%A8%EB%B2%A4%EC%85%98">
       폴더 구성 컨벤션
     </a>
   </li> 
