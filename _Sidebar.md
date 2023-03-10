@@ -1,6 +1,6 @@
 <h1><a href="https://github.com/react-karly/react-karly-project/wiki">Home</a></h1>
 <h1>
-  <a href="https://github.com/react-karly/react-karly-project/wiki">
+  <a href="https://github.com/orgs/react-karly/projects/1">
     Product Backlog
   </a>
 </h1>
