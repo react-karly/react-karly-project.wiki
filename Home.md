@@ -1,3 +1,5 @@
+<img src=https://blog.kakaocdn.net/dn/c5yaqz/btqXXVBqHvp/SEBAeKYrkouV6xZGcWDa9k/img.webp width="200px" />
+
 Market Karly 프로젝트에 오신 것을 환영합니다 🤗
 
 React 프로젝트의 진행 과정을 기록으로 남기는 공간입니다. 
