@@ -80,7 +80,7 @@
   <summary>✍주간 스프린트 회의</summary>
   <ul>
     <li>
-      <a href="">
+      <a href="https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">
         Week1
       </a>
     </li>
