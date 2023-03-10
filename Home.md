@@ -47,12 +47,12 @@ React 프로젝트의 진행 과정을 기록으로 남기는 공간입니다.
 <li><code>docs</code> : README 파일 수정</li>
 </ol>
 
-## ⌨ 마크업 컨벤션
+### ⌨ 마크업 컨벤션
 <ul>
 <li>Mark-up 네이밍 및 id는 <strong>Kebab-case</strong>방식을 사용합니다</li>
 </ul>
 
-## ⌨ CSS 컨벤션
+### ⌨ CSS 컨벤션
 <ul>
 <li>CSS 네이밍은 <strong>logo-title-mobile</strong>의미-의미-뷰 포트 방식을 사용합니다</li>
 <li>CSS 클래스 표기법은 <strong>camelCase</strong>방식을 사용합니다</li>
