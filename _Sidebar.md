@@ -139,7 +139,7 @@
   </li>
 
   <li>
-    <a href="">
+    <a href="https://github.com/react-karly/react-karly-project/wiki/CSS-%EC%BB%A8%EB%B2%A4%EC%85%98">
       CSS 컨벤션
     </a>
   </li> 
