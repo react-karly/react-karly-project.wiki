@@ -127,7 +127,7 @@
   </li>
 
   <li>
-    <a href="">
+    <a href="https://github.com/react-karly/react-karly-project/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98">
       브랜치 컨벤션
     </a>
   </li>
