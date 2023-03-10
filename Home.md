@@ -95,7 +95,7 @@ Market Karly React 프로젝트는 2023년 3월 9일 ~ 2023년 3월 29일까지�
 ## 주간 스프린트 회의
 |week1|week2|week3|
 |---|---|---|
-|[3월 9일 - 3월 15일](https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 16일 - 3월 22일]()|[3월 23일 - 3월 29일]()
+|[3월 9일 - 3월 15일](https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 16일 - 3월 22일](https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98)|[3월 23일 - 3월 29일]()
 
 
 ## 주간 스프린트 회고
