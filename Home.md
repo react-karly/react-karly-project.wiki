@@ -1,6 +1,6 @@
 <br><br><br><br><img src=https://blog.kakaocdn.net/dn/c5yaqz/btqXXVBqHvp/SEBAeKYrkouV6xZGcWDa9k/img.webp width="150" />
 <img src=https://cdn-icons-png.flaticon.com/512/493/493808.png width="100" />
-<br><br><br><br><img src=https://i0.wp.com/news.kurly.com/wp-content/uploads/2022/03/indentity-1.png?fit=410%2C410&ssl=1 width="150" />
+<img src=https://i0.wp.com/news.kurly.com/wp-content/uploads/2022/03/indentity-1.png?fit=410%2C410&ssl=1 width="150" />
 <br>
 <br>
 <br>
