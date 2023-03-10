@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/react-karly/react-karly-project/wiki">Home</a></h1>
+<h1><a href="https://github.com/react-karly/react-karly-project/wiki/%F0%9F%94%A5-React-Karly-Project-%F0%9F%94%A5">Home</a></h1>
 <h1>
   <a href="https://github.com/orgs/react-karly/projects/1">
     Product Backlog
