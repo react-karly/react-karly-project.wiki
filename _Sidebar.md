@@ -7,7 +7,7 @@
 
 <h1>Progress</h1>
 <details>
-  <summary>📆 데일리 스크럼</summary>
+  <summary>📆 <strong>데일리 스크럼</strong></summary>
   <ul>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-10%EC%9D%BC">
