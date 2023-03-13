@@ -7,7 +7,7 @@
 
 <h1>Progress</h1>
 <details>
-  <summary>데일리 스크럼</summary>
+  <summary>📆 데일리 스크럼</summary>
   <ul>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-10%EC%9D%BC">
@@ -77,7 +77,7 @@
   </ul>
 </details>
 <details>
-  <summary>✍주간 스프린트 회의</summary>
+  <summary>💡 주간 스프린트 회의</summary>
   <ul>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">
@@ -97,7 +97,7 @@
   </ul>
 </details>
 <details>
-  <summary>🤦‍♂️주간 스프린트 회고</summary>
+  <summary>💭 주간 스프린트 회고</summary>
   <ul>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0">
