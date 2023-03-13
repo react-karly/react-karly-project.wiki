@@ -11,67 +11,67 @@
   <ul>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-10%EC%9D%BC">
-        3월 10일
+        3월 10일 (금)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-13%EC%9D%BC">
-        3월 13일
+        3월 13일 (월)
       </a>
     </li>
         <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-14%EC%9D%BC">
-        3월 14일
+        3월 14일 (화)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-15%EC%9D%BC">
-        3월 15일
+        3월 15일 (수)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-16%EC%9D%BC">
-        3월 16일
+        3월 16일 (목)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-17%EC%9D%BC">
-        3월 17일
+        3월 17일 (금) 👪  
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-20%EC%9D%BC">
-        3월 20일
+        3월 20일 (월) 
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-21%EC%9D%BC">
-        3월 21일
+        3월 21일 (화)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-22%EC%9D%BC">
-        3월 22일
+        3월 22일 (수)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-23%EC%9D%BC">
-        3월 23일
+        3월 23일 (목)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-24%EC%9D%BC">
-        3월 24일
+        3월 24일 (금) ⭐ 
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-27%EC%9D%BC">
-        3월 27일
+        3월 27일 (월)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-28%EC%9D%BC">
-        3월 28일
+        3월 28일 (화)
       </a>
     </li>
   </ul>
