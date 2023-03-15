@@ -43,7 +43,7 @@
 
 ### 📌 커밋 컨벤션
 <ul>
-<li><code>feat</code></li> : 새로운 기능 추가
+<li><code>feat</code></li>:새로운 기능 추가
 <li><code>fix</code></li> : 버그 수정
 <li><code>test</code></li> : 테스트 코드 작성 및 수정
 <li><code>style</code></li> : 컴포넌트 스타일 및 테마 변경 등의 수정 사항
