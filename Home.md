@@ -51,18 +51,20 @@
 <li><code>setting</code> : Eslint, dependency, config 파일 등의 수정 사항 </li>
 <li><code>docs</code> : README 파일 수정</li>
 </ul>
+<br>
 
 ### 📌 마크업 컨벤션
 <ul>
 <li>Mark-up 네이밍 및 id는 <strong>Kebab-case</strong>방식을 사용합니다</li>
 </ul>
+<br>
 
 ### 📌 CSS 컨벤션
 <ul>
 <li>CSS 네이밍은 <strong>logo-title-mobile</strong>의미-의미-뷰 포트 방식을 사용합니다</li>
 <li>CSS 클래스 표기법은 <strong>Kebab-case</strong>방식을 사용합니다</li>
 </ul>
-
+<br>
 <br>
 
 # 📆 데일리 스크럼
