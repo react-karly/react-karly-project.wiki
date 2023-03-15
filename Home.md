@@ -69,41 +69,41 @@
 Market Karly React 프로젝트는 2023년 3월 9일 ~ 2023년 3월 29일까지의 기간 동안 진행되었습니다.
 
 
-#### 📅 프로젝트 1주차 (03월 09일 ~ 03월 15일)
+#### 📅 프로젝트 1주차 (03월 09일 ~ 03월 17일)
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
 ||||1|2|3|4|
 |5|6|7|8|[9]()|[10]()|[11]()|
-|[12]()|[13]()|[14]()|[15]()|16|17|18|
+|[12]()|[13]()|[14]()|[15]()|16()|17()|18|
 |19|20|21|22|23|24|25|
 |26|27|28|29|30|31|
 
-#### 📅 프로젝트 2주차 (03월 16일 ~ 03월 22일)
+#### 📅 프로젝트 2주차 (03월 18일 ~ 03월 24일)
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
 ||||1|2|3|4|
 |5|6|7|8|9|10|11|
-|12|13|14|15|[16]()|[17]()|[18]()|
-|[19]()|[20]()|[21]()|[22]()|23|24|25|
+|12|13|14|15|[16]|[17]|[18]()|
+|[19]()|[20]()|[21]()|[22]()|23()|24()|25|
 |26|27|28|29|30|31|
 
-#### 📅 프로젝트 3주차 (03월 23일 ~ 03월 29일)
+#### 📅 프로젝트 3주차 (03월 25일 ~ 03월 28일)
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
 ||||1|2|3|4|
 |5|6|7|8|9|10|11|
 |12|13|14|15|16|17|18|
-|19|20|21|22|[23]()|[24]()|[25]()|
-|[26]()|[27]()|[28]()|[29]()|30|31|
+|19|20|21|22|[23]|[24]|[25]()|
+|[26]()|[27]()|[28]()|[29]|30|31|
 
 
 # 💡 주간 스프린트 회의
 |week1|week2|week3|
 |---|---|---|
-|[3월 9일 - 3월 15일](https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 16일 - 3월 22일](https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98)|[3월 23일 - 3월 29일](https://github.com/react-karly/react-karly-project/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98)
+|[3월 9일 - 3월 17일](https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 18일 - 3월 24일](https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98)|[3월 25일 - 3월 28일](https://github.com/react-karly/react-karly-project/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98)
 
 
 # 💭 주간 스프린트 회고
 |week1|week2|week3|
 |---|---|---|
-|[3월 9일 - 3월 15일](https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[3월 16일 - 3월 22일](https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[3월 23일 - 3월 29일](https://github.com/react-karly/react-karly-project/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+|[3월 9일 - 3월 17일](https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[3월 18일 - 3월 24일](https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[3월 25일 - 3월 28일](https://github.com/react-karly/react-karly-project/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
