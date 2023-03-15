@@ -74,7 +74,7 @@ Market Karly React 프로젝트는 2023년 3월 9일 ~ 2023년 3월 29일까지�
 |---|---|---|---|---|---|---|
 ||||1|2|3|4|
 |5|6|7|8|[9]()|[10](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-10%EC%9D%BC)|[11]()|
-|[12]()|[13]()|[14]()|[15]()|[16]()|[17]()|18|
+|[12]()|[13](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-13%EC%9D%BC)|[14](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-14%EC%9D%BC)|[15](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-15%EC%9D%BC)|[16](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-16%EC%9D%BC)|[17](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-17%EC%9D%BC)|18|
 |19|20|21|22|23|24|25|
 |26|27|28|29|30|31|
 
@@ -84,7 +84,7 @@ Market Karly React 프로젝트는 2023년 3월 9일 ~ 2023년 3월 29일까지�
 ||||1|2|3|4|
 |5|6|7|8|9|10|11|
 |12|13|14|15|16|17|[18]()|
-|[19]()|[20]()|[21]()|[22]()|[23]()|[24]()|25|
+|[19]()|[20](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-20%EC%9D%BC)|[21](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-21%EC%9D%BC)|[22](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-22%EC%9D%BC)|[23](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-23%EC%9D%BC)|[24](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-24%EC%9D%BC)|25|
 |26|27|28|29|30|31|
 
 #### 📅 프로젝트 3주차 (03월 25일 ~ 03월 28일)
@@ -94,7 +94,7 @@ Market Karly React 프로젝트는 2023년 3월 9일 ~ 2023년 3월 29일까지�
 |5|6|7|8|9|10|11|
 |12|13|14|15|16|17|18|
 |19|20|21|22|23|24|[25]()|
-|[26]()|[27]()|[28]()|29|30|31|
+|[26]()|[27](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-27%EC%9D%BC)|[28](https://github.com/react-karly/react-karly-project/wiki/3%EC%9B%94-28%EC%9D%BC)|29|30|31|
 
 
 # 💡 주간 스프린트 회의
