@@ -42,15 +42,14 @@
 # 💬 컨벤션
 
 ### 📌 커밋 컨벤션
-<ol>
-<li><code>feat</code> : 새로운 기능 추가</li>
-<li><code>fix</code> : 버그 수정</li>
-<li><code>test</code> : 테스트 코드 작성 및 수정</li>
-<li><code>style</code> : 컴포넌트 스타일 및 테마 변경 등의 수정 사항</li>
-<li><code>chore</code>: 화면 및 로직의 변화가 없는 작업(ex: 파일 구조 변경, 리팩토링)</li>
-<li><code>setting</code>: Eslint, dependency, config 파일 등의 수정 사항 </li>
-<li><code>docs</code> : README 파일 수정</li>
-</ol>
+<code>feat</code> : 새로운 기능 추가
+<code>fix</code> : 버그 수정
+<code>test</code> : 테스트 코드 작성 및 수정
+<code>style</code> : 컴포넌트 스타일 및 테마 변경 등의 수정 사항
+<code>chore</code>: 화면 및 로직의 변화가 없는 작업(ex: 파일 구조 변경, 리팩토링)
+<code>setting</code>: Eslint, dependency, config 파일 등의 수정 사항 
+<code>docs</code> : README 파일 수정
+
 
 ### 📌 마크업 컨벤션
 <ul>
