@@ -81,17 +81,17 @@
   <ul>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">
-        Week1 (3/9-3/15)
+        Week1 (3/9-3/17)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98">
-        Week2 (3/16-3/22)
+        Week2 (3/18-3/24)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98">
-        Week3 (3/23-3/29)
+        Week3 (3/25-3/28)
       </a>
     </li>
   </ul>
@@ -101,17 +101,17 @@
   <ul>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0">
-        Week1 (3/9-3/15)
+        Week1 (3/9-3/17)
       </a>
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0">
-        Week2 (3/16-3/22)
+        Week2 (3/18-3/24)
       </a>
     </li>
  <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0">
-        Week3 (3/23-3/29)
+        Week3 (3/25-3/28)
       </a>
     </li>
   </ul>
