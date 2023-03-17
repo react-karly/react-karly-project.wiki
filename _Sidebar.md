@@ -86,7 +86,7 @@
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98">
-        Week2 (3/18-3/24)
+        Week2 (3/18-3/24) ✔️
       </a>
     </li>
     <li>
@@ -106,7 +106,7 @@
     </li>
     <li>
       <a href="https://github.com/react-karly/react-karly-project/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0">
-        Week2 (3/18-3/24)
+        Week2 (3/18-3/24) ✔️
       </a>
     </li>
  <li>
