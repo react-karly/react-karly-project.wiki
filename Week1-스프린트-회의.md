@@ -32,23 +32,23 @@
 <br>
 
 
-- 김강철
+- <strong>김강철</strong>
     - `메인페이지` UI 완성, 데이터모델링 및 CRUD 기능 완성
 
-- 황혜인
+- <strong>황혜인</strong>
     - `메인페이지` UI 완성
 
-- 이현석
+- <strong>이현석</strong>
     - `상품리스트` UI 완성
 
-- 전원근
+- <strong>전원근</strong>
     - `상세페이지` UI 완성
 
-- 오소민
+- <strong>오소민</strong>
     - `장바구니` UI 완성 
     - `헤더/푸터` UI 완성 
 
-- 박유림
+- <strong>박유림</strong>
     - `로그인/회원가입` UI 완성, 데이터모델링 및 CRUD 기능 완성(시간 여유 있을 시) 
     - `헤더/푸터` UI 완성
 
